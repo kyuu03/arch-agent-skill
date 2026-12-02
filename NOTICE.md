@@ -2,7 +2,9 @@
 
 本版本未擅自为整个平台选择 MIT、Apache 等开源许可证。仓库所有者需要在公开发布前决定代码与技能框架的许可；未附明确许可证不代表公众自动获得修改与再分发授权。GitHub 可见性与开源授权是不同事项。
 
-运行时使用 Python 3.11+ 标准库；页面为本仓库自有 HTML/CSS/JavaScript，不加载 CDN、第三方图标、分析脚本、模型服务或书籍。无需 npm、pip 依赖安装。
+项目工作台和漫步点评的服务端使用 Python 3.11+ 标准库。漫步点评随附 Three.js r180，由 MIT 许可分发。[Three.js 许可原文](walkthrough/walk/vendor/THREE-LICENSE.txt)
+
+启用 AI 追问后，漫步点评将相关截图及点评发送到使用者配置的服务。
 
 `skills/architecture-collaboration/` 是本地可复用框架的源码快照，不带个人资料。维护者发布前应确认对框架及其中代码具有相应权利。
 

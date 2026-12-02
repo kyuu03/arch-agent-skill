@@ -4,13 +4,13 @@
   "files": [
     {
       "path": ".gitignore",
-      "bytes": 221,
-      "sha256": "bae829d58a4e195e766eaddf5cf1a33eaa500b98daba8a284a96b9a756a3229a"
+      "bytes": 553,
+      "sha256": "3daa1b675dbe87b6286d1c2b7fb787fdf0c4ac549f7967f8a60408b5ad35a786"
     },
     {
       "path": "ac_platform/__init__.py",
       "bytes": 23,
-      "sha256": "2a90bd8d0c6fd28571234fe69e0b576ffb2d8d805088ff7297a3c42dd44f7bbb"
+      "sha256": "d0990509e84ae583ee7473a4eca886954108caad3e21b1d634e4cd89235643eb"
     },
     {
       "path": "ac_platform/library.py",
@@ -49,8 +49,8 @@
     },
     {
       "path": "CHANGELOG.md",
-      "bytes": 4149,
-      "sha256": "bf6a4d9fb387cf4d5297d8b8d66c7a0695789b7e1774a43a416c5f3a6800182f"
+      "bytes": 4697,
+      "sha256": "6c7eacec1df26f6e0a951f19fd1d6f4ed24a19729c0c1c6f14cd8a2269f8be73"
     },
     {
       "path": "config.example.json",
@@ -134,13 +134,13 @@
     },
     {
       "path": "NOTICE.md",
-      "bytes": 1265,
-      "sha256": "844713489396cfe89ad08586de59eb1d71b06c6eb1243dc2c554669b688da763"
+      "bytes": 1366,
+      "sha256": "80330aeadcacaaf982955b5544a433032b6bbeb99c4f28137b7941107a60d3d3"
     },
     {
       "path": "README.md",
-      "bytes": 30017,
-      "sha256": "4cbe255fe6ead6608352c76bb7ca4ff57ac29d2ebe396aa5f8b402539c10e849"
+      "bytes": 30198,
+      "sha256": "9bada183879b42db4dcde9506b7f9534c876ac41fee223b568c36de723e27667"
     },
     {
       "path": "skills/architecture-collaboration/agents/openai.yaml",
@@ -149,8 +149,8 @@
     },
     {
       "path": "skills/architecture-collaboration/references/blackboard.md",
-      "bytes": 5948,
-      "sha256": "a4e8b4430924d7139ddba9aab72d703337e305b0acc93944311fee1b9cf35133"
+      "bytes": 7365,
+      "sha256": "ebd576bb1ed0bcf0f030b9f35de25257cd7dd39871b8ddf1c5f05fda00db534b"
     },
     {
       "path": "skills/architecture-collaboration/references/dialogue.md",
@@ -169,13 +169,13 @@
     },
     {
       "path": "skills/architecture-collaboration/references/learning.md",
-      "bytes": 13499,
-      "sha256": "7aba1bfec1164a3a8337f9edbb30e1c17f04fe9a50fa4ef1dd35b943b4d13326"
+      "bytes": 16671,
+      "sha256": "126b5b61e5495be37ae9cbbfe3845f3ff9c6310bc093674d30f381423ea05b9e"
     },
     {
       "path": "skills/architecture-collaboration/references/onboarding.md",
-      "bytes": 5157,
-      "sha256": "96cb7738c4c22c5b779ce711417023670bf9c46d4dc55f0f74776dd48da6ae98"
+      "bytes": 5166,
+      "sha256": "86fb2984e07a4cad730648099e0a3317e49d728943f7b24be9226a04cc27c957"
     },
     {
       "path": "skills/architecture-collaboration/references/requirements.md",
@@ -204,8 +204,8 @@
     },
     {
       "path": "skills/architecture-collaboration/SKILL.md",
-      "bytes": 12556,
-      "sha256": "61f6074dd8bc329a634c893536d12656d952d64671202cbea3d3580a26f4c63b"
+      "bytes": 17643,
+      "sha256": "0e7de321de9f16e596a6f4a46ff351d800518b2d4900f85ecb55c4b0c722782d"
     },
     {
       "path": "tests/test_evidence.py",
@@ -235,7 +235,102 @@
     {
       "path": "VERSION",
       "bytes": 7,
-      "sha256": "653d69a4116e95011cd5a565181a4967e2e300deb54e793a1e35066f8e3a4b28"
+      "sha256": "21a71f6eb4facd7d9182e569b7c940e33f8021b5c83ac93796746587100e14ab"
+    },
+    {
+      "path": "walkthrough/README.md",
+      "bytes": 575,
+      "sha256": "19c6619c28bc8719ceba55c5d5c1bd5aba34db594b564a0bb345d5a630f6c1ce"
+    },
+    {
+      "path": "walkthrough/walk/build_walk.py",
+      "bytes": 13637,
+      "sha256": "53ddf1b270d873bbc7d4f780d1555ae28965a48df306e55b57a124e4fcaeaaba"
+    },
+    {
+      "path": "walkthrough/walk/import_version.py",
+      "bytes": 8619,
+      "sha256": "f850671e83d6f34eb5af5686bafab1a3f64670566aaece7f15639ff443608317"
+    },
+    {
+      "path": "walkthrough/walk/launch.py",
+      "bytes": 1963,
+      "sha256": "bf52d4c0767cf8a730e3ceed7fb96ed2b5dec6f3d7b896afa224430a5bfcb14b"
+    },
+    {
+      "path": "walkthrough/walk/models.json",
+      "bytes": 68,
+      "sha256": "dcf3e7658bcae2c906616000d5d03f1981531da8ac8279514f6a71c92fcbe8bf"
+    },
+    {
+      "path": "walkthrough/walk/platform.config.example.json",
+      "bytes": 305,
+      "sha256": "37e94dc24a4d63ed6566f19c96506e8dfd2d6007ceb40ed3fb3eb740b01a22d4"
+    },
+    {
+      "path": "walkthrough/walk/server.py",
+      "bytes": 38526,
+      "sha256": "e1a643a3763574fc0fd33134bdd8aee35544cef7d675c42e932277406531ffae"
+    },
+    {
+      "path": "walkthrough/walk/vendor/THREE-LICENSE.txt",
+      "bytes": 1081,
+      "sha256": "bfe119ea4fd413f5f7ca3fcd63adb0c4a073ed39daa2fe7d3e6b769e21272601"
+    },
+    {
+      "path": "walkthrough/walk/vendor/three.core.js",
+      "bytes": 1403455,
+      "sha256": "eb077d2417f61d3e6d9264c317cabc4ea35769ed6b0ab533067292a550784c20"
+    },
+    {
+      "path": "walkthrough/walk/vendor/three.module.js",
+      "bytes": 603113,
+      "sha256": "c8211c69345d2e9949dc7a8ac969380497aa0600a5a8ac6a459c8cd02dd9cb8a"
+    },
+    {
+      "path": "walkthrough/walk/web/index.html",
+      "bytes": 2320,
+      "sha256": "0f5588fe683a3919950204284f83e1a68678c88908d0b4b853c91826cf64c0ab"
+    },
+    {
+      "path": "walkthrough/walk/web/robot.js",
+      "bytes": 13702,
+      "sha256": "01174240270afee278a3438ef1699724ec1ea8c324033fdc3c072f98212caef5"
+    },
+    {
+      "path": "walkthrough/walk/web/style.css",
+      "bytes": 4145,
+      "sha256": "c96bb2e3acc4f751c7bfc16ab5ffe5f001f7df7444e5be87f84f883eb3bee589"
+    },
+    {
+      "path": "walkthrough/walk/web/viewer.js",
+      "bytes": 21781,
+      "sha256": "0f5727907008a95af07f6b9c256218cd67f68bf2173110078323726c335b0a41"
+    },
+    {
+      "path": "walkthrough/打开漫步点评.cmd",
+      "bytes": 171,
+      "sha256": "b94caf1f0ce6bf2156b4e1e958a7b39511614879c0dae94b56f6d702029032a9"
+    },
+    {
+      "path": "walkthrough/文档/AI_安装指南.md",
+      "bytes": 6259,
+      "sha256": "ab5ff5712db39e0a525ac2a20ae2fd0dd188917692f397df2a29c6ea4d4c3695"
+    },
+    {
+      "path": "walkthrough/文档/使用说明_漫步点评.md",
+      "bytes": 3560,
+      "sha256": "7fe4bdc1511be612903979c89965c03c0752560adcdb46c5d45e41a6be3e4800"
+    },
+    {
+      "path": "walkthrough/文档/设计逻辑指南.md",
+      "bytes": 3592,
+      "sha256": "c652811395c80e9745c48cc86ad3e2c2a0cb141176e1100f57d8f8988fdff6a5"
+    },
+    {
+      "path": "walkthrough/版本模型/说明.md",
+      "bytes": 1750,
+      "sha256": "8b0a259b679c4e3d9a0c80a3dd78ac4419a5be776cef365be370ace4c934dc00"
     }
   ],
   "scope": "core only; heuristic scan, not a proof of all confidentiality or rights"

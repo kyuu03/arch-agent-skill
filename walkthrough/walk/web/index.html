@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>方案漫步点评平台</title><link rel="stylesheet" href="/style.css">
+</head><body>
+<div id="view" aria-label="方案三维模型"></div>
+
+<div id="hud">
+  <div class="hud-left">
+    <label class="model-pick">模型 <select id="model-select"></select></label>
+    <span id="load" class="load-chip" role="status">正在加载…</span>
+    <span id="ghost-chip" class="load-chip" role="status" hidden>穿墙中 · G</span>
+  </div>
+  <canvas id="minimap" width="132" height="176" aria-label="位置与朝向"></canvas>
+</div>
+
+<div id="hint" hidden>点击画面开始漫步 · W A S D 移动 · 空格 跳 · G 穿墙 · Shift 快走 · F 停下点评 · R 切换周边 · Esc 释放鼠标</div>
+
+<aside id="robot" aria-label="AI 点评机器人">
+  <button id="robot-toggle" aria-expanded="true" aria-controls="robot-body">
+    <span class="dot"></span>AI 点评
+    <span id="robot-count" class="count"></span>
+  </button>
+  <div id="robot-body">
+    <div class="robot-head">
+      <span id="ai-status" class="ai-status" role="status">连接中…</span>
+    </div>
+    <div id="robot-log" class="robot-log" aria-live="polite"></div>
+    <div id="robot-shot-strip" class="shot-strip" hidden></div>
+    <textarea id="robot-note" rows="3" maxlength="1000" placeholder="停在这里，说一句你此刻的感觉…"></textarea>
+    <div class="robot-actions">
+      <button id="robot-shot" class="ghost">记录此处 · F</button>
+      <button id="robot-paste" class="ghost">粘贴截图</button>
+      <button id="robot-reset" class="ghost">换视点</button>
+      <button id="robot-close" class="ghost" disabled>结束此点</button>
+      <button id="robot-send" class="primary" disabled>记录此处</button>
+    </div>
+    <div class="robot-foot">
+      <span id="robot-feedback" class="robot-feedback" role="status">点画面开始漫步，停在想点评的位置按 F。</span>
+      <button id="robot-clear" class="ghost export" hidden>清空</button>
+      <button id="robot-export" class="ghost export" disabled>结束并导出</button>
+    </div>
+  </div>
+</aside>
+
+<script src="/robot.js"></script>
+<script type="module" src="/viewer.js"></script>
+</body></html>

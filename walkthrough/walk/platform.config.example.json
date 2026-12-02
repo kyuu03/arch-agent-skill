@@ -1,0 +1,20 @@
+{
+  "platform": {
+    "title": "漫步点评",
+    "port": 8790,
+    "scheme": "",
+    "context": ""
+  },
+  "paths": {
+    "versions_root": "",
+    "vendor": ""
+  },
+  "api": {
+    "base_url": "",
+    "api_key": "",
+    "models": [],
+    "judge": "",
+    "soft_deadline": 18,
+    "max_tokens": 2400
+  }
+}
